@@ -1,19 +1,14 @@
 import './App.css'
-import ButtonComponent from './components/Button'
-import ParagraphComponent from './components/Paragraph'
+import SimpleCard from './components/SimpleCard'
 
 function App() {
- 
-  let paragraph = 'Lorem, ipsum dolor sit amet consectetur adipisicing elit. Ipsa sapiente perferendis dicta, recusandae quibusdam provident nulla ut cumque similique facilis.'
+
 
   return (
-    <div className="flex flex-col items-center justify-center min-h-screen ">
-      <ButtonComponent buttonText={'My Button 1'}> </ButtonComponent>
-      <ButtonComponent buttonText={'Login'} />
-      <ButtonComponent buttonText={'Logout'} />
-      <ParagraphComponent paragraphText={paragraph} />
-      <ParagraphComponent paragraphText={'This is my paragraph'} />
-      <ParagraphComponent title={'My title'} paragraphText={'This is my paragraph 4d'} />
+    <div className="flex flex-row items-center justify-center min-h-screen gap-x-2 ">
+      <SimpleCard cardTitle='Nike Shoes' cardDescription='Best shoes in the universer' imageUrl={"https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"} />
+      <SimpleCard cardTitle='Adidas Shoes' cardDescription='Best shoes in the universer' imageUrl={"https://images.unsplash.com/photo-1542291026-7eec264c27ff?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8c2hvZXN8ZW58MHx8MHx8fDA%3D"} />
+      <SimpleCard cardTitle='Bata Shoes' cardDescription='Best shoes in the universer' imageUrl={"https://img.daisyui.com/images/stock/photo-1606107557195-0e29a4b5b4aa.webp"} />
     </div>
   )
 }
